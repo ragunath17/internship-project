@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <h1>Welcome to My Portfolio</h1>
+            <p>I am a web developer with a passion for creating beautiful and responsive websites.</p>
+            <p class="intro">
+                With expertise in <b>Frontend</b> (React.js, HTML, CSS, JavaScript) and
+                <b>Backend</b> (Node.js, Express, SQLite/MySQL), I create web applications that are
+                fast, scalable, and user-friendly.
+            </p>
+        </section>
+
+        <section id="about">
+            <h2 class="about-heading">About Me</h2>
+            <p class="about-description">
+                I am a passionate <b>Full-Stack Web Developer</b> with hands-on experience in building
+                responsive, interactive, and user-friendly web applications. My expertise lies in
+                <b>HTML, CSS, JavaScript, React.js, Node.js, and SQL/NoSQL databases</b>.
+            </p>
+            <p class="about-description">
+                Over the past few projects, I have worked on <b>frontend-focused assignments</b> such as
+                developing dashboards, registration apps, and portfolio websites, along with backend
+                setups using <b>Node.js and SQLite</b>.
+            </p>
+        </section>
+
+        <section id="portfolio">
+            <h2 class="portfolio-heading">My Projects</h2>
+            <div class="project-gallery">
+                <div class="project">
+                    <h3>Webinar Registration App</h3>
+                    <p>A simple React app with <b>3 routes (Home, Register, Not Found)</b>.
+                        Includes a <b>form with validation</b> (Name, Topic selection), styled-components for UI, and
+                        redirection upon successful registration.
+                        Created for coding test with full test case coverage.</p>
+                </div>
+                <div class="project">
+                    <h3>COVID-19 Dashboard</h3>
+                    <p>A React-based dashboard displaying COVID-19 statistics with <b>state-wise data, search, sorting,
+                            and bar chart visualizations</b>.
+                        Data fetched via API integration and styled to be fully responsive. Implemented <b>routing,
+                            accessibility, and test cases</b>.</p>
+                </div>
+
+            </div>
+        </section>
+        <section id="contact">
+            <h2><i class="fas fa-envelope"></i> Contact Me</h2>
+            <form id="contactForm" class="contact-form">
+
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i> Your Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope-open"></i> Your Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message"><i class="fas fa-comment-dots"></i> Your Message:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Type your message here..."
+                        required></textarea>
+                </div>
+
+                <button type="submit"><i class="fas fa-paper-plane"></i> Submit</button>
+            </form>
+            <p id="formResponse" style="display:none; color:green; margin-top:10px;">✅ Thank you! Your message has been
+                received.</p>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+        <div>
+            <a href="https://www.linkedin.com/in/ragunath-jj-9928451b6/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/ragunath17" target="_blank">GitHub</a>
+        </div>
+        <div class="subscribe">
+            <h3>Subscribe to Newsletter</h3>
+            <form>
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit"><i class="fas fa-bell"></i> Subscribe</button>
+            </form>
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
